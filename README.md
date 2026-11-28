@@ -89,7 +89,7 @@ HaflingerEV/
 - [ ] CAD model
 
 ## Acknowledgments
-I used Claude (Anthropic) as an assistant while working on this project, mainly for parts of the MATLAB code, translation, researching components and cross-checking calculations. The concept, calculations, the requirements and the design are my own.
+I used Claude (Anthropic) as an assistant while working on this project, mainly for checking the MATLAB code, translation, researching components and cross-checking calculations. The concept, calculations, the requirements and the design are my own.
 
 ## Author
 Georg Müller, B.Sc. Mechanical Engineering, TU Munich
