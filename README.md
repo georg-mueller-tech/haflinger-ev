@@ -81,11 +81,11 @@ HaflingerEV/
 - [x] Gearbox pre-sizing: loads, gears, geometry, shafts, planet bearings
 - [x] Motor selection: PMSM 20/40 kW 96 V kit (210 Nm, 7000 rpm)
 - [x] Battery pack: 30s2p EVE LF280K, 96 V, 53.8 kWh, one BMS, 2 boxes (15s2p, 48 V each) under the load bed
-- [ ] Motor torque curve from datasheet (currently const. torque / const. power)
+- [x] Motor torque curve from datasheet (currently const. torque / const. power)
 - [x] Mass budget bottom-up (data/mass_budget.csv, most values still estimates)
 - [x] Tyres: 31x10.5R15 class, r_dyn 0.38 m
 - [ ] Shaft check with bending moments (DIN 743)
-- [ ] Shift elements (ring brake, lock-up clutch)
+- [x] Shift elements (ring brake, lock-up clutch)
 - [ ] CAD model
 
 ## Acknowledgments
