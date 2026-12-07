@@ -10,7 +10,7 @@ side boxes and a petrol range extender that charges at standstill.
 |---|---|
 | Occupants / payload | 2 persons, 500 kg |
 | Daily range | 80 km off-road |
-| Max. gradient | 65 % |
+| Max. gradient | 60 % |
 | Top speed | 80 km/h |
 | Width / ground clearance | ≤ 1.5 m / ≥ 300 mm |
 | Solar yield | ≥ 5 kWh on a clear day |
